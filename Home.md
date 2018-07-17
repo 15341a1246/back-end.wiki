@@ -1,4 +1,3 @@
-Welcome to the back-end wiki!
 import htmlfile
          
 fantasy_html = htmlfile.HtmlFile('C:\\Stories\\Fantasy\\archive.html')
