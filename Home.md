@@ -1,7 +1,7 @@
 Welcome to the back-end wiki!
-import zipfile
+import htmlfile
          
-fantasy_zip = zipfile.ZipFile('C:\\Stories\\Fantasy\\archive.zip')
-fantasy_zip.extractall('C:\\Library\\Stories\\Fantasy')
+fantasy_html = htmlfile.HtmlFile('C:\\Stories\\Fantasy\\archive.html')
+fantasy_html.extractall('C:\\Library\\Stories\\Fantasy')
  
-fantasy_zip.close()
+fantasy_html.close()
